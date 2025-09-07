@@ -1,0 +1,7 @@
+{
+  "name": "Crop Disease Visualizer",
+  "description": "An AI-powered tool for farmers to diagnose crop diseases by photo and learn to identify them through interactive visualizations using Gemini.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
